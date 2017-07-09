@@ -4,8 +4,9 @@ List of web apps that work well:
 - [Twitter](https://mobile.twitter.com) - micro-blog
 - [Google News](https://news.google.com) - news aggregator
 - [How's My SSL?](https://www.howsmyssl.com) - tests the SSL capabilities of your WebView
-- [Hacker News](https://news.ycombinator.com) - interesting stuff for programmers
-- [Reddit](https://m.reddit.com) - aggregated list ans discussion of interesting links from the internet
+- [Hacker News](https://news.ycombinator.com) - interesting stuff for programmers and others
+- [Reddit](https://www.reddit.com) - aggregation of interesting links and discussion
 - [Voat](https://voat.co) - clone of Reddit
 - [OpenStreetMap](https://openstreetmap.org) - Maps and directions
 - [Strava](https://strava.com) - track your outdoor activities
+- [Meetup.com](https://meetup.com) - meetups in your area
