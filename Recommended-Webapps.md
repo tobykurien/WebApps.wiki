@@ -6,6 +6,7 @@ List of web apps that work well:
 - [How's My SSL?](https://www.howsmyssl.com) - tests the SSL capabilities of your WebView
 - [Hacker News](https://news.ycombinator.com) - interesting stuff for programmers and others
 - [Reddit](https://www.reddit.com) - aggregation of interesting links and discussion
+  - [Freddy](freddy.spacejack.ca) - fast reddit PWA
 - [Voat](https://voat.co) - clone of Reddit
 - [OpenStreetMap](https://openstreetmap.org) - Maps and directions
 - [Strava](https://strava.com) - track your outdoor activities
