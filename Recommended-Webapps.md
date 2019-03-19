@@ -9,6 +9,6 @@ List of web apps that work well:
   - [Freddy](freddy.spacejack.ca) - fast reddit PWA
 - [Voat](https://voat.co) - clone of Reddit
 - [OpenStreetMap](https://openstreetmap.org) - Maps and directions
-- [Strava](https://strava.com) - track your outdoor activities
+- [Strava](https://strava.com) - social network for outdoor activities (but without the tracking part)
 - [Meetup.com](https://meetup.com) - meetups in your area
 - [Trello.com](https://trello.com) - Project management and issue tracking
