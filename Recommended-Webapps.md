@@ -4,6 +4,7 @@ List of web apps that work well:
 - [Facebook](https://m.facebook.com) - social network
 - [Twitter](https://mobile.twitter.com) - micro-blog
 - [Google News](https://news.google.com) - news aggregator
+- [Bing News](https://news.bing.com) - another news aggregator
 - [How's My SSL?](https://www.howsmyssl.com) - tests the SSL capabilities of your WebView
 - [Hacker News](https://news.ycombinator.com) - interesting stuff for programmers and others
 - [Reddit](https://www.reddit.com) - aggregation of interesting links and discussion
