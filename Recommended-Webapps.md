@@ -1,5 +1,6 @@
 List of web apps that work well:
 
+- [GitHub](https://github.com) - this site! Can even browse code, merge pull requests, etc.
 - [Facebook](https://m.facebook.com) - social network
 - [Twitter](https://mobile.twitter.com) - micro-blog
 - [Google News](https://news.google.com) - news aggregator
