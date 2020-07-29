@@ -8,12 +8,12 @@ List of web apps that work well:
 - [How's My SSL?](https://www.howsmyssl.com) - tests the SSL capabilities of your WebView
 - [Hacker News](https://news.ycombinator.com) - interesting stuff for programmers and others
 - [Reddit](https://www.reddit.com) - aggregation of interesting links and discussion
-  - [Freddy](freddy.spacejack.ca) - fast reddit PWA
+- [Freddy](https://freddy.spacejack.ca) - fast Reddit PWA
 - [Voat](https://voat.co) - clone of Reddit
-- [OpenStreetMap](https://openstreetmap.org) - Maps and directions
-= [TomTom](https://mydrive.tomtom.com) - traffic and navigation
-- [Strava](https://strava.com) - social network for outdoor activities (but without the tracking part)
-- [Meetup.com](https://meetup.com) - meetups in your area
-- [Trello.com](https://trello.com) - Project management and issue tracking
-- [Mastodon](https://mastodon.social) - Federated twitter-like social network
+- [OpenStreetMap](https://www.openstreetmap.org) - maps and directions
+- [TomTom](https://mydrive.tomtom.com) - traffic and navigation
+- [Strava](https://www.strava.com) - social network for outdoor activities, but without the tracking part
+- [Meetup.com](https://www.meetup.com) - meetups in your area
+- [Trello.com](https://trello.com) - project management and issue tracking
+- [Mastodon](https://mastodon.social) - federated Twitter-like social network
 - [Smashwords](https://www.smashwords.com) - DRM-free e-book store
