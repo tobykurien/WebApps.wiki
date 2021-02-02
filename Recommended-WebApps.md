@@ -16,6 +16,7 @@ List of web apps that work well:
 - [Miniflux](https://github.com/miniflux/miniflux) - minimalist feed reader
 - [Nitter](https://nitter.net/) - open source, fast, privacy-respecting alternate frontend for Twitter
 - [OpenStreetMap](https://www.openstreetmap.org) - maps and directions
+- [Proxy for Gopher and Gemini](https://proxy.vulpes.one/) - access Gopherspace and Geminispace
 - [Reddit](https://www.reddit.com) - aggregation of interesting links and discussion
 - [Smashwords](https://www.smashwords.com) - DRM-free e-book store
 - [Strava](https://www.strava.com) - social network for outdoor activities, but without the tracking part
