@@ -23,7 +23,7 @@ List of web apps that work well:
 - [Teddit](http://teddit.net/) - alternative, fast, open-source frontend for Reddit
 - [TomTom](https://mydrive.tomtom.com) - traffic and navigation
 - [Trello.com](https://trello.com) - project management and issue tracking
-- [Twitter](https://mobile.twitter.com) - micro-blog
+- [Twitter](https://mobile.twitter.com) - micro-blog [Currently broken](https://github.com/tobykurien/WebApps/issues/226)
 
 PWA sites as possible web app sources:
 - [Appscope](https://appsco.pe/)
