@@ -4,7 +4,6 @@ Some lesser-known web apps to try:
 - [Bing News](https://news.bing.com) - another news aggregator
 - [Cryptee](https://github.com/cryptee/web-client) - notes editor and picture manager with end-to-end encryption
 - [Freddy](https://freddy.spacejack.ca) - fast Reddit PWA
-- [Google News](https://news.google.com) - news aggregator
 - [Hacker News](https://news.ycombinator.com) - interesting stuff for programmers and others
 - [How's My SSL?](https://www.howsmyssl.com) - tests the SSL capabilities of your WebView
 - [Invidious](https://invidious.site) - alternate, self-hostable frontend for YouTube
