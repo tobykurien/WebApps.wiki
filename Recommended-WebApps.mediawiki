@@ -1,4 +1,4 @@
-Some lesser-known web apps to try:
+### Some lesser-known web apps to try:
 
 - [Bibliogram](bibliogram.art/) - self-hostable alternative frontend for Instagram
 - [Bing News](https://news.bing.com) - another news aggregator
